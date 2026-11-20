@@ -103,30 +103,25 @@ class _SplashScreenState extends State<SplashScreen>
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        // Logo Kalender dengan aksen ungu pastel
+                        // Logo Aplikasi JadwalKu 3D
                         Container(
-                          width: 104,
-                          height: 104,
+                          width: 112,
+                          height: 112,
                           decoration: BoxDecoration(
-                            gradient: const LinearGradient(
-                              colors: [AppColors.primaryLight, AppColors.primary],
-                              begin: Alignment.topLeft,
-                              end: Alignment.bottomRight,
-                            ),
                             borderRadius: BorderRadius.circular(28),
                             boxShadow: [
                               BoxShadow(
                                 color: AppColors.primary.withValues(alpha: 0.35),
-                                blurRadius: 20,
+                                blurRadius: 24,
                                 offset: const Offset(0, 10),
                               ),
                             ],
                           ),
-                          child: const Center(
-                            child: Icon(
-                              Icons.calendar_month_rounded,
-                              size: 54,
-                              color: Colors.white,
+                          child: ClipRRect(
+                            borderRadius: BorderRadius.circular(28),
+                            child: Image.asset(
+                              'assets/images/app_logo.png',
+                              fit: BoxFit.cover,
                             ),
                           ),
                         ),

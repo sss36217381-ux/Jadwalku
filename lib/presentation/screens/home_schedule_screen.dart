@@ -282,15 +282,25 @@ class _HomeScheduleScreenState extends State<HomeScheduleScreen> {
                           Row(
                             children: [
                               Container(
-                                padding: const EdgeInsets.all(6),
+                                width: 32,
+                                height: 32,
                                 decoration: BoxDecoration(
-                                  color: AppColors.primarySoft,
-                                  borderRadius: BorderRadius.circular(10),
+                                  borderRadius: BorderRadius.circular(9),
+                                  boxShadow: [
+                                    BoxShadow(
+                                      color: AppColors.primary
+                                          .withValues(alpha: 0.2),
+                                      blurRadius: 6,
+                                      offset: const Offset(0, 2),
+                                    ),
+                                  ],
                                 ),
-                                child: const Icon(
-                                  Icons.calendar_month_rounded,
-                                  color: AppColors.primary,
-                                  size: 18,
+                                child: ClipRRect(
+                                  borderRadius: BorderRadius.circular(9),
+                                  child: Image.asset(
+                                    'assets/images/app_logo.png',
+                                    fit: BoxFit.cover,
+                                  ),
                                 ),
                               ),
                               const SizedBox(width: 8),
